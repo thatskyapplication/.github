@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Question
+    about: This issue tracker is for not for questions. Please join the support server to ask questions! 
+    url: https://thatskyapplication.com/support
   - name: Guide
     about: We have a guide in case you need it!
     url: https://guide.thatskyapplication.com
