@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="100" viewBox="0 0 134 100">
+	<defs>
+		<radialGradient id="sky" cx=".5" cy="1.18" r="1.25">
+			<stop stop-color="#17244f" />
+			<stop offset=".45" stop-color="#0b1436" />
+			<stop offset="1" stop-color="#070c22" />
+		</radialGradient>
+		<radialGradient id="glow">
+			<stop stop-color="#a5b5f1" stop-opacity=".32" />
+			<stop offset=".35" stop-color="#a5b5f1" stop-opacity=".16" />
+			<stop offset=".7" stop-color="#a5b5f1" stop-opacity=".04" />
+			<stop offset="1" stop-color="#a5b5f1" stop-opacity="0" />
+		</radialGradient>
+	</defs>
+	<rect x="2.5" y="2.5" width="129" height="95" rx="11.5" fill="url(#sky)" stroke="#a5b5f1" stroke-opacity=".22" />
+	<circle cx="67" cy="38" r="36" fill="url(#glow)" />
+	<path transform="translate(53 24) scale(1.1667)" fill="#e0f2fe" fill-opacity=".92" fill-rule="evenodd" d="M12 1.45Q12.7 3.45 15.1 4.05 12.7 4.65 12 6.45 11.3 4.65 8.9 4.05 11.3 3.45 12 1.45Z M12 7.35A7.6 7.6 0 1 1 12 22.55 7.6 7.6 0 1 1 12 7.35Z M12 9.55A5.4 5.4 0 1 0 12 20.35 5.4 5.4 0 1 0 12 9.55Z M11 11.55C11 10.15 13 10.15 13 11.55V14.55L15.3 16.15C16.4 16.95 15.3 18.65 14.1 17.85L11.4 16.05Q11 15.75 11 15.05Z M0.2 6.25Q3.5 7.95 6.3 8.05 3.1 10.75 3 14.95 1 13.95 0.5 11.75L2.9 11.85Q0.5 10.35 0.2 6.25Z M23.8 6.25Q23.5 10.35 21.1 11.85L23.5 11.75Q23 13.95 21 14.95 20.9 10.75 17.7 8.05 20.5 7.95 23.8 6.25Z" />
+	<text x="67" y="73" fill="#e0f2fe" fill-opacity=".88" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="12" font-weight="500" letter-spacing=".25" text-anchor="middle">Schedule</text>
+</svg>

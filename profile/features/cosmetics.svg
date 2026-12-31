@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="100" viewBox="0 0 134 100">
+	<defs>
+		<radialGradient id="sky" cx=".5" cy="1.18" r="1.25">
+			<stop stop-color="#17244f" />
+			<stop offset=".45" stop-color="#0b1436" />
+			<stop offset="1" stop-color="#070c22" />
+		</radialGradient>
+		<radialGradient id="glow">
+			<stop stop-color="#a5b5f1" stop-opacity=".32" />
+			<stop offset=".35" stop-color="#a5b5f1" stop-opacity=".16" />
+			<stop offset=".7" stop-color="#a5b5f1" stop-opacity=".04" />
+			<stop offset="1" stop-color="#a5b5f1" stop-opacity="0" />
+		</radialGradient>
+	</defs>
+	<rect x="2.5" y="2.5" width="129" height="95" rx="11.5" fill="url(#sky)" stroke="#a5b5f1" stroke-opacity=".22" />
+	<circle cx="67" cy="38" r="36" fill="url(#glow)" />
+	<path transform="translate(53 24) scale(1.1667)" fill="#e0f2fe" fill-opacity=".92" fill-rule="evenodd" d="M8 3.25Q12 6.25 16 3.25C17.4 6.25 20.4 8.45 23.4 10.05 22.9 12.25 21.9 13.95 20 15.55L16.9 12.45 18.8 16.65C17.4 18.35 15.7 19.25 14.2 19.75L12.9 16.55 13 20.35 12 20.75 11 20.35 11.1 16.55 9.8 19.75C8.3 19.25 6.6 18.35 5.2 16.65L7.1 12.45 4 15.55C2.1 13.95 1.1 12.25 0.6 10.05 3.6 8.45 6.6 6.25 8 3.25Z M12 6.55Q11.3 9.85 8.3 10.65 11.3 11.45 12 14.75 12.7 11.45 15.7 10.65 12.7 9.85 12 6.55Z" />
+	<text x="67" y="73" fill="#e0f2fe" fill-opacity=".88" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="12" font-weight="500" letter-spacing=".25" text-anchor="middle">Cosmetics</text>
+</svg>

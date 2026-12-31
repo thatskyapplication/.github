@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="100" viewBox="0 0 134 100">
+	<defs>
+		<radialGradient id="sky" cx=".5" cy="1.18" r="1.25">
+			<stop stop-color="#17244f" />
+			<stop offset=".45" stop-color="#0b1436" />
+			<stop offset="1" stop-color="#070c22" />
+		</radialGradient>
+		<radialGradient id="glow">
+			<stop stop-color="#a5b5f1" stop-opacity=".32" />
+			<stop offset=".35" stop-color="#a5b5f1" stop-opacity=".16" />
+			<stop offset=".7" stop-color="#a5b5f1" stop-opacity=".04" />
+			<stop offset="1" stop-color="#a5b5f1" stop-opacity="0" />
+		</radialGradient>
+	</defs>
+	<rect x="2.5" y="2.5" width="129" height="95" rx="11.5" fill="url(#sky)" stroke="#a5b5f1" stroke-opacity=".22" />
+	<circle cx="67" cy="38" r="36" fill="url(#glow)" />
+	<path transform="translate(53 24) scale(1.1667)" fill="#e0f2fe" fill-opacity=".92" fill-rule="evenodd" d="M10.9 1.9Q12 0.2 13.1 1.9C15.6 5.6 18.5 8.6 22.1 10.9Q23.8 12 22.1 13.1C18.5 15.5 15.5 18.5 13.1 22.1Q12 23.8 10.9 22.1C8.5 18.5 5.5 15.5 1.9 13.1Q0.2 12 1.9 10.9C5.5 8.5 8.4 5.6 10.9 1.9Z M6.8 12.6 10.2 16Q11 16.8 11.9 15.8L17.3 9.5C18.3 8.3 16.6 6.9 15.5 8L10.9 13 8.3 10.9C7.2 10 5.9 11.6 6.8 12.6Z M2 2Q5.5 2.1 5.8 5.8 2.1 5.5 2 2Z M22 2Q21.9 5.5 18.2 5.8 18.5 2.1 22 2Z M2 22Q2.1 18.5 5.8 18.2 5.5 21.9 2 22Z M22 22Q18.5 21.9 18.2 18.2 21.9 18.5 22 22Z" />
+	<text x="67" y="73" fill="#e0f2fe" fill-opacity=".88" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="12" font-weight="500" letter-spacing=".25" text-anchor="middle">Checklist</text>
+</svg>

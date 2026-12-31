@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="100" viewBox="0 0 134 100">
+	<defs>
+		<radialGradient id="sky" cx=".5" cy="1.18" r="1.25">
+			<stop stop-color="#17244f" />
+			<stop offset=".45" stop-color="#0b1436" />
+			<stop offset="1" stop-color="#070c22" />
+		</radialGradient>
+		<radialGradient id="glow">
+			<stop stop-color="#a5b5f1" stop-opacity=".32" />
+			<stop offset=".35" stop-color="#a5b5f1" stop-opacity=".16" />
+			<stop offset=".7" stop-color="#a5b5f1" stop-opacity=".04" />
+			<stop offset="1" stop-color="#a5b5f1" stop-opacity="0" />
+		</radialGradient>
+	</defs>
+	<rect x="2.5" y="2.5" width="129" height="95" rx="11.5" fill="url(#sky)" stroke="#a5b5f1" stroke-opacity=".22" />
+	<circle cx="67" cy="38" r="36" fill="url(#glow)" />
+	<path transform="translate(53 24) scale(1.1667)" fill="#e0f2fe" fill-opacity=".92" fill-rule="evenodd" d="M10.75 22.2 7.35 9.5 13.65 1.2 15.95 9.2 12.45 22.2Z M12.85 5.5 9.15 10.2 11.65 17.2 11.05 10.4Z M0.75 8.4 5.75 10.9 8.85 21.7 3.55 17.6Z M14.35 21.6 17.35 11.2 23.25 7.9 19.75 18Z M2.05 4.7 4.85 3.2 6.35 7.9Z M18.05 7.5 17.85 2.1 21.25 3.9Z M0.75 20.2 5.45 21.9 1.95 22.8Z M18.25 21.9 22.75 19.9 21.65 22.8Z" />
+	<text x="67" y="73" fill="#e0f2fe" fill-opacity=".88" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="12" font-weight="500" letter-spacing=".25" text-anchor="middle">Shard eruptions</text>
+</svg>
