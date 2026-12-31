@@ -10,6 +10,6 @@ body:
   - type: textarea
     attributes:
       label: Bug report
-      description: Please describe your issue in detail! The more information you provide, the eaiser its remediation will be!
+      description: Please describe your issue in detail! The more information you provide, the easier its remediation will be!
     validations:
       required: true
